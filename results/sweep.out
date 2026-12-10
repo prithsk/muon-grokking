@@ -1,0 +1,9 @@
+PE eta_min=0.001 lam=0.1 t1=18874 t2=19785
+PE eta_min=0.001 lam=0.01 t1=13646 t2=20762
+PE eta_min=0.003 lam=0.01 t1=4739 t2=7112
+PE eta_min=0.003 lam=0.1 t1=6481 t2=6786
+PE eta_min=0.001 lam=1 t1=19696 t2=19792
+PE eta_min=0.003 lam=1 t1=6755 t2=6788
+PE eta_min=0.01 lam=0.01 t1=1562 t2=2275
+PE eta_min=0.01 lam=0.1 t1=2085 t2=2177
+PE eta_min=0.01 lam=1 t1=2167 t2=2178

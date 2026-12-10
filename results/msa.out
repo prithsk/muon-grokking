@@ -1,0 +1,19 @@
+check rotation  MSA = 0.0
+check scale x3  MSA = 0.0
+GD-rich seed0: train acc 0.998, relative W1 change 171.95
+GD-rich seed1: train acc 0.998, relative W1 change 162.67
+GD-rich seed2: train acc 0.998, relative W1 change 173.80
+GD-lazy seed0: train acc 0.998, relative W1 change 0.01
+GD-lazy seed1: train acc 0.998, relative W1 change 0.01
+GD-lazy seed2: train acc 0.998, relative W1 change 0.01
+Muon-rich-init seed0: train acc 1.000, relative W1 change 179.10
+Muon-rich-init seed1: train acc 1.000, relative W1 change 184.16
+Muon-rich-init seed2: train acc 1.000, relative W1 change 190.88
+
+mean similarity (within group = across seeds, between = all pairs)
+  GD-rich         vs GD-rich          MSA-sim 0.911   Procrustes-sim 0.999
+  GD-rich         vs GD-lazy          MSA-sim 0.657   Procrustes-sim 0.991
+  GD-rich         vs Muon-rich-init   MSA-sim 0.747   Procrustes-sim 0.995
+  GD-lazy         vs GD-lazy          MSA-sim 0.849   Procrustes-sim 0.996
+  GD-lazy         vs Muon-rich-init   MSA-sim 0.613   Procrustes-sim 0.981
+  Muon-rich-init  vs Muon-rich-init   MSA-sim 0.783   Procrustes-sim 0.995
